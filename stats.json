@@ -1,0 +1,48 @@
+{
+ "repo": "4500-heat-apis-for-agents-by-agentpopulation",
+ "title": "Heat API endpoints",
+ "kind": "topic",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 4589,
+ "unique_urls": 4589,
+ "services": 798,
+ "formats": {
+  "json": 4481,
+  "xml": 56,
+  "csv": 22,
+  "geojson": 30
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 3043,
+  "Government & Open Data": 1089,
+  "Transport & Mobility": 129,
+  "Hydrology & Oceans": 78,
+  "Environment": 55,
+  "Statistics & Economy": 47,
+  "Science": 35,
+  "Health": 29,
+  "Energy": 26,
+  "Hazards": 24,
+  "Weather & Climate": 19,
+  "Maritime": 11,
+  "Aviation": 3,
+  "Finance": 1
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows whose title contains one of these words: `heat`; rows of organisations tagged `coursework-org` and rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/Heat_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 4589
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
